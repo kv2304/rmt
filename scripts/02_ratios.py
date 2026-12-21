@@ -5,8 +5,8 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 import numpy as np
 
-from random_matrices.ensembles import goe, gue, poisson
-from random_matrices.spectra import gap_ratios, ratio_surmise
+from rmt.ensembles import goe, gue, poisson
+from rmt.spectra import gap_ratios, ratio_surmise
 
 FIG_DIR = Path(__file__).resolve().parent.parent / "figures"
 
