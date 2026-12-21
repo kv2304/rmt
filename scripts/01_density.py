@@ -5,8 +5,8 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 import numpy as np
 
-from random_matrices.ensembles import goe
-from random_matrices.spectra import semicircle
+from rmt.ensembles import goe
+from rmt.spectra import semicircle
 
 FIG_PATH = Path(__file__).resolve().parent.parent / "figures" / "density.png"
 
